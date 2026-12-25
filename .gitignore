@@ -3,3 +3,7 @@ node_modules/
 package*.json
 
 results/raw/
+.env
+.venv/
+.DS_Store
+NOTIZ.md
