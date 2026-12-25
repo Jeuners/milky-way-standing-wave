@@ -6,6 +6,7 @@ Can one standing wave of a very light field explain the rotation of the Milky Wa
 
 - [`preprint.pdf`](preprint.pdf): the preprint in English
 - [`preprint_de.pdf`](preprint_de.pdf): the German original
+- [Interactive simulation](https://claude.ai/artifact/J3z1m8aGRcbme4dPWN3j3L): try the wave yourself, change its start width and watch the stars (German, English version in progress)
 
 ![Radial velocity spread of stars against the initial width of the field](figures/fig2_velocity_spread.png)
 
