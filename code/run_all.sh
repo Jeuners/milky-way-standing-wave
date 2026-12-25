@@ -11,5 +11,6 @@ python3 stars_gas.py
 python3 time_series.py
 bash runs_3d.sh
 python3 figures.py
-python3 preprint.py
+python3 figures.py de
+python3 preprint_de.py
 node print_pdf.js

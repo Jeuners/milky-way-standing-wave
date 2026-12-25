@@ -16,11 +16,13 @@ Can one standing wave of a very light field explain the rotation of the Milky Wa
 
 - `code/model.py`: equations, visible matter, measured points, spherical solver, test stars
 - `code/runs_sphere.py`: all spherically symmetric runs and controls
-- `code/run_3d.py`, `code/runs_3d.sh`: full 3D runs
+- `code/run_3d.py`, `code/runs_3d.sh`: 3D runs of versions 1.0 and 1.1 (visible matter fixed)
+- `code/run_3d_moving.py`, `code/runs_3d_moving.sh`: 3D runs of version 1.2 with [Jaxion](https://github.com/JaxionProject/jaxion), visible matter fixed or moving
+- `code/ring_test.py`, `code/collect_3d.py`: which part of the field stirs the stars, comparison bins for the Gaia profiles
 - `code/ground_state.py`: wave at rest, fit, stability forwards and backwards in time
 - `code/comparison.py`: wave, NFW halo and constant speed fitted to the same data
 - `code/clock_source.py`, `code/wall_vs_well.py`, `code/stars_gas.py`: rejected routes
-- `code/time_series.py`, `code/figures.py`, `code/preprint.py`, `code/print_pdf.js`: figures and PDF
+- `code/time_series.py`, `code/figures.py`, `code/preprint.py`, `code/preprint_de.py`, `code/print_pdf.js`: figures and PDF
 - `results/*.csv`: the numbers behind the preprint
 
 ## Reproduce
@@ -29,7 +31,7 @@ Can one standing wave of a very light field explain the rotation of the Milky Wa
 cd code && pip install -r requirements.txt && npm install playwright && npx playwright install chromium && bash run_all.sh
 ```
 
-The 3D runs take roughly 15 to 40 minutes depending on the machine, everything else a few minutes. All random numbers use fixed seeds.
+The 3D runs of version 1.2 are started separately with `bash runs_3d_moving.sh` and need Jaxion (commit 3d4f0d4) with JAX 0.6.0; about 20 minutes on an Apple M4. The other 3D runs take roughly 15 to 40 minutes depending on the machine, everything else a few minutes. All random numbers use fixed seeds.
 
 ## Columns
 
@@ -45,8 +47,11 @@ The 3D runs take roughly 15 to 40 minutes depending on the machine, everything e
 
 `results/model_comparison.csv` has its own columns: `fitted_to` (data set used for the fit), `model`, the fitted values, `dev_*` and `v50` as above.
 
+`results/three_d_moving.csv` has more columns: `axes` (shape of the initial field), `visible` (visible matter fixed or moving), `sigma_z` (vertical spread), `*_start7_10` (stars that started at 7–10 kpc; `only_round`, `round_and_sloshing`, `round_and_oval`: stirred by these parts of the field only), `sigma_*_std_a_b` and `sigma_*_half68_a_b` (stars found at a–b kpc at the end: standard deviation, half width of the central 68%).
+
 ## Versions
 
+- **1.2**: 3D runs repeated with Jaxion and with visible matter that can move. Holding it fixed had stirred up the stars artificially, so the 3D spreads in 1.0 and 1.1 are too high. Comparison with measured spreads by radius. The spherical runs are unchanged.
 - **1.1**: comparison with a standard dark matter halo (NFW) and a constant speed, stricter yardstick for the rotation curve, one more bound on the particle mass. Model and runs are unchanged.
 - **1.0**: first version, https://doi.org/10.5281/zenodo.25628112
 
