@@ -7,5 +7,7 @@ authors:
     given-names: H.G.O.
     website: https://dillenberg.net
 version: "1.0"
+doi: 10.5281/zenodo.25628111
+date-released: 2026-12-25
 license: [MIT, CC-BY-4.0]
 keywords: [Milky Way, rotation curve, fuzzy dark matter, Schrödinger-Poisson, soliton, initial conditions]

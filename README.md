@@ -1,5 +1,7 @@
 # A single standing wave in the Milky Way
 
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25628111-0f8a7c)](https://doi.org/10.5281/zenodo.25628111)
+
 Can one standing wave of a very light field explain the rotation of the Milky Way? And what brings it to rest? This repository holds the preprint, the code and all results, including the runs that failed.
 
 - [`preprint.pdf`](preprint.pdf): the preprint in English
@@ -38,6 +40,12 @@ The 3D runs take roughly 15 to 40 minutes depending on the machine, everything e
 | `fluct_M8` | relative fluctuation of the field mass within 8 kpc during the last 4 Gyr |
 | `sigma_r` | radial velocity spread of the test stars in km/s |
 | `held_percent` | share of stars below 1.5 times their starting radius |
+
+## Cite
+
+Dillenberg, H.G.O. (2026). *A single standing wave in the Milky Way needs a calm, compact beginning.* Preprint, Zenodo. https://doi.org/10.5281/zenodo.25628111
+
+This DOI always leads to the latest version. Version 1.0 is https://doi.org/10.5281/zenodo.25628112
 
 ## Credits and license
 
