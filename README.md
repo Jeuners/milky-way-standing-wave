@@ -9,7 +9,7 @@ Can one standing wave of a very light field explain the rotation of the Milky Wa
 
 ![Radial velocity spread of stars against the initial width of the field](figures/fig2_velocity_spread.png)
 
-**In short:** if the field starts compact, the wave settles and the stars stay calm. If it collapses from a wide start, the wave keeps fluctuating and stirs up the stars. Still open are why the field began compact, the missing gravity at 50 kpc and the very small particle mass (section 6 of the preprint). Not peer reviewed.
+**In short:** if the field starts compact, the wave settles and the stars stay calm. If it collapses from a wide start, the wave keeps fluctuating and stirs up the stars. A standard dark matter halo describes the older rotation curve and the speed at 50 kpc better, the wave describes the two newer Gaia curves better (Table 1 of the preprint). Still open are why the field began compact, the missing gravity at 50 kpc and the very small particle mass (section 6 of the preprint). Not peer reviewed.
 
 ## Contents
 
@@ -17,6 +17,7 @@ Can one standing wave of a very light field explain the rotation of the Milky Wa
 - `code/runs_sphere.py`: all spherically symmetric runs and controls
 - `code/run_3d.py`, `code/runs_3d.sh`: full 3D runs
 - `code/ground_state.py`: wave at rest, fit, stability forwards and backwards in time
+- `code/comparison.py`: wave, NFW halo and constant speed fitted to the same data
 - `code/clock_source.py`, `code/wall_vs_well.py`, `code/stars_gas.py`: rejected routes
 - `code/time_series.py`, `code/figures.py`, `code/preprint.py`, `code/print_pdf.js`: figures and PDF
 - `results/*.csv`: the numbers behind the preprint
@@ -41,11 +42,18 @@ The 3D runs take roughly 15 to 40 minutes depending on the machine, everything e
 | `sigma_r` | radial velocity spread of the test stars in km/s |
 | `held_percent` | share of stars below 1.5 times their starting radius |
 
+`results/model_comparison.csv` has its own columns: `fitted_to` (data set used for the fit), `model`, the fitted values, `dev_*` and `v50` as above.
+
+## Versions
+
+- **1.1**: comparison with a standard dark matter halo (NFW) and a constant speed, stricter yardstick for the rotation curve, one more bound on the particle mass. Model and runs are unchanged.
+- **1.0**: first version, https://doi.org/10.5281/zenodo.25628112
+
 ## Cite
 
 Dillenberg, H.G.O. (2026). *A single standing wave in the Milky Way needs a calm, compact beginning.* Preprint, Zenodo. https://doi.org/10.5281/zenodo.25628111
 
-This DOI always leads to the latest version. Version 1.0 is https://doi.org/10.5281/zenodo.25628112
+This DOI always leads to the latest version.
 
 ## Credits and license
 

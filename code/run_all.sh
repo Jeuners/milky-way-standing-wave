@@ -3,6 +3,7 @@
 set -e
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
 python3 ground_state.py
+python3 comparison.py
 python3 runs_sphere.py
 python3 wall_vs_well.py
 python3 clock_source.py

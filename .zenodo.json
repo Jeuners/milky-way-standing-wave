@@ -2,7 +2,7 @@
   "title": "A single standing wave in the Milky Way needs a calm, compact beginning",
   "upload_type": "publication",
   "publication_type": "preprint",
-  "description": "<p>We test whether a single, permanently standing wave of a very light field, instead of a cloud of particles, can explain the rotation of the Milky Way out to 25 kpc. We solve the Schrödinger–Poisson equation in the gravitational field of the visible matter. With two fitted values (field mass 155·10⁹ solar masses, particle mass 1.05·10⁻²⁴ eV), the wave at rest deviates by 3.5% from the fitted rotation curve and by 1.9% and 2.7% from two later Gaia analyses that were not fitted. The history is decisive. If the field collapses from a wide start (80 kpc), the wave still fluctuates after billions of years and gives test stars a radial velocity spread of 63–75 km/s. If it starts compact (10–14 kpc), the spread is 11–45 km/s. Full 3D runs give 67–92 and 24–58 km/s. The model provides too little gravity at 50 kpc, and its particle mass lies far below known lower bounds for a field that makes up all dark matter.</p><p>Not peer reviewed. The archive contains the preprint in English (preprint.pdf) and German (preprint_de.pdf, original), the code (MIT License) and all results (CC BY 4.0). Programming, calculations, literature search, draft text and translation were done with the help of the AI system Claude (Anthropic).</p>",
+  "description": "<p>We test whether a single, permanently standing wave of a very light field, instead of a cloud of particles, can explain the rotation of the Milky Way out to 25 kpc. We solve the Schrödinger–Poisson equation in the gravitational field of the visible matter. With two fitted values (field mass 155·10⁹ solar masses, particle mass 1.05·10⁻²⁴ eV), the wave at rest deviates by 3.5% from the fitted rotation curve and by 1.9% and 2.7% from two later Gaia analyses that were not fitted. A standard dark matter halo (NFW) with two fitted values does better on the fitted curve (0.4%) and at 50 kpc; the wave does better on the two later analyses. The history is decisive. If the field collapses from a wide start (80 kpc), the wave still fluctuates after billions of years and gives test stars a radial velocity spread of 63–75 km/s. If it starts compact (10–14 kpc), the spread is 11–45 km/s. Full 3D runs give 67–92 and 24–58 km/s. The model provides too little gravity at 50 kpc, and its particle mass lies far below known lower bounds for a field that makes up all dark matter.</p><p>New in version 1.1: comparison with a standard dark matter halo, a stricter yardstick and one more bound on the particle mass. Model and runs are unchanged.</p><p>Not peer reviewed. The archive contains the preprint in English (preprint.pdf) and German (preprint_de.pdf, original), the code (MIT License) and all results (CC BY 4.0). Programming, calculations, literature search, draft text and translation were done with the help of the AI system Claude (Anthropic).</p>",
   "creators": [
     {
       "name": "Dillenberg, H.G.O."
@@ -11,7 +11,7 @@
   "license": "cc-by-4.0",
   "access_right": "open",
   "language": "eng",
-  "version": "1.0",
+  "version": "1.1",
   "keywords": [
     "Milky Way",
     "rotation curve",

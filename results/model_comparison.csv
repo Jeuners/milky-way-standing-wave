@@ -1,0 +1,10 @@
+fitted_to,model,value_1,fit_1,value_2,fit_2,dev_eilers,dev_ou,dev_jiao,v50
+eilers,wave,field_mass_1e9,155.5,particle_mass_1e24_eV,1.05,3.55,1.89,2.70,136
+eilers,nfw,M200_1e12,0.6401,concentration,18.95,0.43,4.65,5.31,179
+eilers,constant,speed_km_s,217.7,,,4.81,8.94,9.93,218
+ou,wave,field_mass_1e9,146.9,particle_mass_1e24_eV,1.088,3.69,1.42,1.89,133
+ou,nfw,M200_1e12,0.3695,concentration,36.55,4.33,2.86,3.17,158
+ou,constant,speed_km_s,210,,,5.96,8.17,8.13,210
+jiao,wave,field_mass_1e9,146.6,particle_mass_1e24_eV,1.056,4.19,2.10,1.21,133
+jiao,nfw,M200_1e12,0.3551,concentration,36.35,4.34,3.04,2.98,156
+jiao,constant,speed_km_s,204.9,,,7.59,8.52,7.73,205
