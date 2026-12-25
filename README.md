@@ -1,0 +1,46 @@
+# A single standing wave in the Milky Way
+
+Can one standing wave of a very light field explain the rotation of the Milky Way? And what brings it to rest? This repository holds the preprint, the code and all results, including the runs that failed.
+
+- [`preprint.pdf`](preprint.pdf): the preprint in English
+- [`preprint_de.pdf`](preprint_de.pdf): the German original
+
+![Radial velocity spread of stars against the initial width of the field](figures/fig2_velocity_spread.png)
+
+**In short:** if the field starts compact, the wave settles and the stars stay calm. If it collapses from a wide start, the wave keeps fluctuating and stirs up the stars. Still open are why the field began compact, the missing gravity at 50 kpc and the very small particle mass (section 6 of the preprint). Not peer reviewed.
+
+## Contents
+
+- `code/model.py`: equations, visible matter, measured points, spherical solver, test stars
+- `code/runs_sphere.py`: all spherically symmetric runs and controls
+- `code/run_3d.py`, `code/runs_3d.sh`: full 3D runs
+- `code/ground_state.py`: wave at rest, fit, stability forwards and backwards in time
+- `code/clock_source.py`, `code/wall_vs_well.py`, `code/stars_gas.py`: rejected routes
+- `code/time_series.py`, `code/figures.py`, `code/preprint.py`, `code/print_pdf.js`: figures and PDF
+- `results/*.csv`: the numbers behind the preprint
+
+## Reproduce
+
+```bash
+cd code && pip install -r requirements.txt && npm install playwright && npx playwright install chromium && bash run_all.sh
+```
+
+The 3D runs take roughly 15 to 40 minutes depending on the machine, everything else a few minutes. All random numbers use fixed seeds.
+
+## Columns
+
+| Column | Meaning |
+|---|---|
+| `mass_1e9`, `width_kpc`, `disorder` | initial field: mass in 10⁹ solar masses, width, disordered fraction |
+| `dev_*` | deviation from the measured rotation curve in per cent |
+| `M25_1e9` | field mass within 25 kpc in 10⁹ solar masses |
+| `v50`, `M50_total_1e9` | circular speed (km/s) and total mass at 50 kpc |
+| `fluct_M8` | relative fluctuation of the field mass within 8 kpc during the last 4 Gyr |
+| `sigma_r` | radial velocity spread of the test stars in km/s |
+| `held_percent` | share of stars below 1.5 times their starting radius |
+
+## Credits and license
+
+Question and guiding ideas: H.G.O. Dillenberg ([dillenberg.net](https://dillenberg.net)). Programming, calculations, draft text and translation with the help of the AI system Claude (Anthropic).
+
+Code: MIT (`LICENSE`). Text, figures and results: CC BY 4.0 (`LICENSE-TEXT.md`). Please credit H.G.O. Dillenberg.

@@ -1,0 +1,12 @@
+quantity,value
+M_1e9,155.46
+m_1e24_eV,1.0499
+dev_eilers,3.5495
+dev_ou,1.8868
+dev_jiao,2.7009
+half_density_kpc,6.0983
+M25_1e9,151.57
+v50,136.03
+density_change_4gyr_forward,0.0016419
+density_change_4gyr_backward,0.0016419
+M25_no_gravity_after_0.5gyr,7.8193

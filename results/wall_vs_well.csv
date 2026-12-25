@@ -1,0 +1,5 @@
+kind,wall_radius_kpc,dev_speed,sigma_r,on_orbit_25percent
+well,,0.6,2.7,100
+wall,25,19.4,77.3,61
+wall,15,16.7,63.8,66
+wall,10,15.2,50.3,72
