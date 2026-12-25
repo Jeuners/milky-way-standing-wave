@@ -6,7 +6,7 @@ Can one standing wave of a very light field explain the rotation of the Milky Wa
 
 - [`preprint.pdf`](preprint.pdf): the preprint in English
 - [`preprint_de.pdf`](preprint_de.pdf): the German original
-- [Interactive simulation](https://claude.ai/artifact/J3z1m8aGRcbme4dPWN3j3L): try the wave yourself, change its start width and watch the stars (German, English version in progress)
+- [Interactive simulation](https://claude.ai/artifact/J3z1m8aGRcbme4dPWN3j3L): try the wave yourself, change its start width and watch the stars (German and English)
 
 ![Radial velocity spread of stars against the initial width of the field](figures/fig2_velocity_spread.png)
 
@@ -51,7 +51,8 @@ The 3D runs of version 1.2 are started separately with `bash runs_3d_moving.sh` 
 
 ## Versions
 
-- **1.2**: 3D runs repeated with Jaxion and with visible matter that can move. Holding it fixed had stirred up the stars artificially, so the 3D spreads in 1.0 and 1.1 are too high. Comparison with measured spreads by radius. The spherical runs are unchanged.
+- **1.2.1**: the yardstick for the velocity spread is now the spread measured with Gaia (about 31–35 km/s at 8 kpc) instead of 30–55 km/s. The review cited for that range uses it for the asymmetric drift correction, not for the spread. Two wordings on the 3D runs are more precise. All runs are unchanged.
+- **1.2** (https://doi.org/10.5281/zenodo.25635269): 3D runs repeated with Jaxion and with visible matter that moves as one rigid body. Holding it fixed had stirred up the stars artificially, so the 3D spreads in 1.0 and 1.1 are too high. Comparison with measured spreads by radius. The spherical runs are unchanged.
 - **1.1**: comparison with a standard dark matter halo (NFW) and a constant speed, stricter yardstick for the rotation curve, one more bound on the particle mass. Model and runs are unchanged.
 - **1.0**: first version, https://doi.org/10.5281/zenodo.25628112
 

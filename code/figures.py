@@ -17,7 +17,7 @@ DE = {
     'Ou et al. (not fitted)': 'Ou u. a. (nicht angepasst)',
     'Jiao et al. (not fitted)': 'Jiao u. a. (nicht angepasst)',
     'Ablimit and Zhao 2017 (not fitted)': 'Ablimit und Zhao 2017 (nicht angepasst)',
-    'Milky Way,\ntypical': 'Milchstraße,\ntypisch',
+    'Gaia,\nat 8 kpc': 'Gaia,\nbei 8 kpc',
     'spherical runs': 'Kugelrechnung',
     '3D, visible matter fixed (as in v1.1)': '3D, sichtbare Materie fest (wie in 1.1)',
     '3D, visible matter moves': '3D, sichtbare Materie beweglich',
@@ -55,8 +55,8 @@ a.set(xlabel=t('distance from the centre (kpc)'), ylabel=t('circular speed (km/s
 a.legend(frameon=False, loc='lower left', fontsize=8)
 f.tight_layout(); f.savefig(f'../figures/fig1_rotation_curve{LANG}.svg'); f.savefig(f'../figures/fig1_rotation_curve{LANG}.png', dpi=200)
 f, a = plt.subplots(figsize=(6.6, 3))
-a.axhspan(30, 55, color='#e6e6e2', lw=0)
-a.text(97, 42, t('Milky Way,\ntypical'), va='center', fontsize=8)
+a.axhspan(31, 35, color='#d2d2cc', lw=0)
+a.text(104, 37, t('Gaia,\nat 8 kpc'), va='bottom', fontsize=8)
 for n in ('sphere_width_scan', 'sphere_compact_10', 'sphere_compact_20', 'sphere_wide'):
     q = [x for x in read(n) if float(x['disorder']) <= .2 and float(x['dev_eilers']) <= 10]
     a.plot([float(x['width_kpc']) for x in q], [float(x['sigma_r']) for x in q], 'o', color=W, ms=4.5, alpha=.6, label=t('spherical runs') if 'wide' in n else None)
