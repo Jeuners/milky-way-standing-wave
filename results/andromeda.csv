@@ -1,0 +1,12 @@
+curve,chi2_same_clock,chi2_own,chi2_nfw,joint_cost_ou,joint_cost_jiao,chi2_rule_A,chi2_rule_B
+milky_way_ou,1.41,1.41,15.78,0.0,-0.0,16.08,19.23
+milky_way_jiao,0.91,0.91,15.46,-0.0,0.0,15.42,18.57
+andromeda_corbelli,36.93,9.03,8.18,19.13,19.34,12.13,11.07
+andromeda_chemin,125.59,17.51,30.63,36.32,34.34,44.07,34.99
+andromeda_zhang,30.71,3.54,4.04,26.44,26.26,12.13,8.3
+andromeda_corbelli_to_30_kpc,11.22,4.37,4.72,5.32,5.15,,
+andromeda_corbelli_errors_only,79.94,24.05,29.67,34.77,33.76,,
+andromeda_corbelli_visible_mass_twice_as_free,34.13,6.15,8.06,21.44,21.66,,
+andromeda_chemin_to_30_kpc,14.05,5.65,7.0,6.3,6.13,,
+andromeda_chemin_errors_only,1073.35,231.64,411.21,36.32,34.34,,
+andromeda_chemin_visible_mass_twice_as_free,113.68,14.51,30.26,36.32,34.34,,

@@ -1,5 +1,6 @@
 #!/bin/bash
-# Recomputes everything and builds the PDF. Start it inside code/.
+# Recomputes the spherical and older 3D runs and builds the PDF. Start it inside code/.
+# Separate and slower: runs_3d_moving.sh, runs_live_disc.sh (both need Jaxion), runs_galaxies.sh
 set -e
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
 python3 ground_state.py

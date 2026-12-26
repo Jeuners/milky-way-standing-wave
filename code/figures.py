@@ -88,3 +88,20 @@ axs[0].set_ylabel(t('radial velocity spread (km/s)'))
 H = [plt.Line2D([], [], color=c, lw=w, ls=l) for c, w, l in ((T, 2.4, '-'), (T, 2.4, '--'), (D, 1.4, '-'), (W, 1.4, '-'), ('#c9a227', 1.4, '-'))]
 f.legend(H, [t('measured, Melnik et al.'), t('measured, Sun et al.'), t('wide start'), t('compact start'), t('compact, strongly oval')], frameon=False, loc='lower center', ncol=3, fontsize=8)
 f.tight_layout(rect=(0, .13, 1, 1)); f.savefig(f'../figures/fig4_spread_by_radius{LANG}.svg'); f.savefig(f'../figures/fig4_spread_by_radius{LANG}.png', dpi=200)
+
+# version 1.3: oscillation time wanted by other galaxies
+DE.update({'preferred oscillation time (years)': 'bevorzugte Schwingungsdauer (Jahre)', 'highest measured speed (km/s)': 'größtes gemessenes Tempo (km/s)', 'compatible': 'verträglich', 'contradicts': 'widerspricht', 'Milky Way\nvalue': 'Wert der\nMilchstraße',
+           'wave, Milky Way clock': 'Welle, Takt der Milchstraße', 'wave, own clock': 'Welle, eigener Takt', 'NFW halo': 'NFW-Halo', 'radius (kpc)': 'Abstand (kpc)', 'speed (km/s)': 'Tempo (km/s)', 'dwarf galaxy': 'Zwerggalaxie', 'large galaxy': 'große Galaxie'})
+q = read('sparc_fits'); ty = lambda l: 4.135667696e-15 / 3.15576e7 / 10 ** l; lm = ty(np.array([float(x['log_own_mass']) for x in q])); vm = np.array([float(x['vmax']) for x in q]); bad = np.array([float(x['chi2_wave']) - float(x['chi2_wave_own_mass']) > 16 for x in q])
+f, axs = plt.subplots(1, 3, figsize=(6.8, 3.1), gridspec_kw=dict(width_ratios=[1.35, 1, 1])); a = axs[0]
+a.scatter(lm[~bad], vm[~bad], s=11, color='#9aa5ad', label=t('compatible')); a.scatter(lm[bad], vm[bad], s=13, color=D, marker='D', label=t('contradicts')); a.axvline(ty(np.log10(M_FIELD)), color=W, lw=1.8)
+a.text(ty(np.log10(M_FIELD)) * .8, 420, t('Milky Way\nvalue'), color=W, fontsize=7, va='center', ha='right'); a.set_xscale('log'); a.set_yscale('log'); a.set_yticks([20, 50, 100, 200, 400]); a.set_yticklabels([20, 50, 100, 200, 400]); a.minorticks_off(); a.set_ylim(6.5, 560); a.set_xlim(.35, 6e4); a.set_xticks([1, 10, 100, 1000, 10000]); a.set_xticklabels(['1', '10', '100', '1.000' if LANG else '1,000', '10.000' if LANG else '10,000'])
+a.set_xlabel(t('preferred oscillation time (years)'), fontsize=7.5); a.set_ylabel(t('highest measured speed (km/s)'), fontsize=7.5); a.legend(frameon=False, fontsize=7, loc='lower right', handletextpad=.1)
+for a, n, l in zip(axs[1:], ('DDO154', 'NGC2841'), ('dwarf galaxy', 'large galaxy')):
+    e = [x for x in read('sparc_examples') if x['galaxy'] == n]; c = lambda k: [float(x[k]) for x in e]
+    a.errorbar(c('r'), c('v'), c('err'), fmt='o', color=T, ms=2.5, lw=.7)
+    H = [a.plot(c('r'), c(k), color=u, lw=1.6, ls=s)[0] for k, u, s in (('wave', W, '-'), ('wave_own_mass', '#4a5fa8', '--'), ('nfw', '#c9a227', '-.'))]
+    a.set_title(f'{n}, {t(l)}', fontsize=7.5, loc='left'); a.set_xlabel(t('radius (kpc)'), fontsize=7.5); a.set_ylim(0, None)
+axs[1].set_ylabel(t('speed (km/s)'), fontsize=7.5); [a.tick_params(labelsize=7) for a in axs]
+f.legend(H, [t('wave, Milky Way clock'), t('wave, own clock'), t('NFW halo')], frameon=False, loc='lower center', ncol=3, fontsize=7.5)
+f.tight_layout(rect=(0, .07, 1, 1)); f.savefig(f'../figures/fig5_other_galaxies{LANG}.svg'); f.savefig(f'../figures/fig5_other_galaxies{LANG}.png', dpi=200)
